@@ -1654,7 +1654,7 @@ function SiteShell({ children }) {
 							className: "text-ink",
 							children: "Potatoes: The Potato Plot"
 						}),
-						" by Blue and the Awesome Dudes. Part of The Education Revolution pocket guide series. Home-garden guidance, not a soil test and not a pesticide label. Potatoes (",
+						" by Blue and the Awesome Dudes. Part of the Blue and the Awesome Dudes Mini Field Guides series. Home-garden guidance, not a soil test and not a pesticide label. Potatoes (",
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("em", { children: "Solanum tuberosum" }),
 						") and sweet potatoes (",
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("em", { children: "Ipomoea batatas" }),

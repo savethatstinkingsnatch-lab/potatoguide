@@ -99,7 +99,7 @@ function Home() {
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-10 sm:px-6 sm:py-16 lg:grid-cols-12 lg:items-end">
         <div className="lg:col-span-7">
           <p className="text-xs font-medium tracking-widest text-russet-deep uppercase">
-            The Education Revolution Pocket Guide, Volume 13 · by Blue and the Awesome Dudes
+            Blue and the Awesome Dudes Mini Field Guides, Volume 13 · by Blue and the Awesome Dudes
           </p>
           <h1 className="mt-4 max-w-xl font-display text-4xl text-ink sm:text-6xl">
             Every color. Both plants. The bags you already have.

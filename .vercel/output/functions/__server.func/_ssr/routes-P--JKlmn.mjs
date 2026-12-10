@@ -93,7 +93,7 @@ function Home() {
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "text-xs font-medium tracking-widest text-russet-deep uppercase",
-						children: "The Education Revolution Pocket Guide, Volume 13 · by Blue and the Awesome Dudes"
+						children: "Blue and the Awesome Dudes Mini Field Guides, Volume 13 · by Blue and the Awesome Dudes"
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
 						className: "mt-4 max-w-xl font-display text-4xl text-ink sm:text-6xl",

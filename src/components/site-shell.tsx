@@ -94,7 +94,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
         <div className="mx-auto max-w-6xl px-4 py-8 text-sm leading-relaxed text-muted sm:px-6">
           <p>
             <span className="text-ink">Potatoes: The Potato Plot</span> by Blue and the Awesome
-            Dudes. Part of The Education Revolution pocket guide series. Home-garden guidance, not
+            Dudes. Part of the Blue and the Awesome Dudes Mini Field Guides series. Home-garden guidance, not
             a soil test and not a pesticide label. Potatoes (<em>Solanum tuberosum</em>) and sweet
             potatoes (<em>Ipomoea batatas</em>) are different plants. A US grocery “yam” is almost
             always an orange sweet potato, not a true yam.
